@@ -1,8 +1,13 @@
 {
     "manifest_version": 3,
-    "name": "Password Vault Shortcut",
+    "name": "Blackb0x shortcut key",
+    "icons": {
+        "16": "logoiconsmall.png",
+        "48": "logoiconsmall.png",
+        "128": "logoiconsmall.png"
+    },
     "version": "1.0",
-    "description": "Adds a quick-access icon inside input fields to open your password vault.",
+    "description": "Adds a quick-access badge to the Blackb0x vault inside input fields.",
     "permissions": [],
     "content_scripts": [
         {

@@ -1,4 +1,4 @@
-const VAULT_URL = "http://127.0.0.1:5001/";
+const VAULT_URL = "http://unmetallurgically-unfendered-mariyah.ngrok-free.dev";
 function injectIcon(input) {
   if (input.dataset.vaultInjected) return;
   input.dataset.vaultInjected = "true";
@@ -15,6 +15,7 @@ function injectIcon(input) {
   btn.innerHTML = `<img src="${chrome.runtime.getURL('logoiconsmall.png')}" width="16" height="16" />`;
 
   btn.addEventListener("click", (e) => {
+    if (e.detail === 0) return; // detail is 0 when triggered by keyboard, 1+ for mouse clicks
     e.preventDefault();
     e.stopPropagation();
     window.open(VAULT_URL, "_blank");
