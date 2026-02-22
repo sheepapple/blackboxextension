@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "Password Vault Shortcut",
+    "version": "1.0",
+    "description": "Adds a quick-access icon inside input fields to open your password vault.",
+    "permissions": [],
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "content.css"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "your-icon.png"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}

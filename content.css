@@ -1,0 +1,33 @@
+.vault-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+}
+
+.vault-wrapper input {
+  padding-right: 36px !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.vault-btn {
+  position: absolute;
+  right: 6px;
+  background: #f0f0f0;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  transition: background 0.15s, color 0.15s;
+  z-index: 9999;
+}
+
+.vault-btn:hover {
+  background: #ddd;
+  color: #333;
+}
