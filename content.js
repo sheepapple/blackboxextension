@@ -1,5 +1,4 @@
-const VAULT_URL = "http://127.0.0.1:5001/"; // 🔁 Change this to your actual vault URL
-
+const VAULT_URL = "http://127.0.0.1:5001/";
 function injectIcon(input) {
   if (input.dataset.vaultInjected) return;
   input.dataset.vaultInjected = "true";
