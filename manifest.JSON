@@ -20,7 +20,7 @@
     "web_accessible_resources": [
         {
             "resources": [
-                "your-icon.png"
+                "logoiconsmall.png"
             ],
             "matches": [
                 "<all_urls>"
